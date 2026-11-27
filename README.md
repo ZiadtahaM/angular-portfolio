@@ -1,6 +1,6 @@
 # Modern Angular Developer Portfolio: Server-Side Rendered Architecture
 
-Production-grade developer portfolio built using modern Angular with standalone components, Tailwind CSS styling, TypeScript strict checking, and Node.js Server-Side Rendering (SSR).
+Developer portfolio built with Angular standalone components, Tailwind CSS, strict TypeScript and Node.js server-side rendering (SSR).
 
 ```mermaid
 graph TD
@@ -18,8 +18,8 @@ graph TD
 
 - **Angular Modern Architecture**: Component-driven design utilizing Angular's latest control flow and standalone components.
 - **Tailwind CSS Styling**: Responsive layout tokens, custom utility classes, and dark-mode compatible palettes.
-- **Server-Side Rendering (SSR)**: Pre-rendered HTML generation via `server.ts` for instant first-load latency and optimal SEO crawlability.
-- **Full TypeScript Type Safety**: Typed models for project metadata, experience timelines, and tech stack proficiencies.
+- **Server-Side Rendering (SSR)**: Pre-rendered HTML generated via `server.ts`.
+- **Full TypeScript Type Safety**: Typed models for project metadata, experience timelines and the tech stack.
 
 ## Technology Stack
 
