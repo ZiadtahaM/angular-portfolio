@@ -1,42 +1,23 @@
-# Modern Angular Developer Portfolio: Server-Side Rendered Architecture
+# Angular portfolio
 
-Developer portfolio built with Angular standalone components, Tailwind CSS, strict TypeScript and Node.js server-side rendering (SSR).
+A personal portfolio site in Angular 17 with server-side rendering and Tailwind CSS.
 
-```mermaid
-graph TD
-    Browser[Client Browser] --> Ingress[Node.js SSR Server: server.ts]
-    Ingress --> Engine[Angular Universal Engine]
-    Engine --> PreRender[Pre-Rendered HTML + Tailwind CSS]
-    PreRender --> Hydration[Client Hydration]
-    Hydration --> Router[Angular Router]
-    Router --> HomeView[Hero & Professional Summary]
-    Router --> ProjectView[Interactive Project Showcase]
-    Router --> ContactView[Contact & Inquiries Section]
-```
+## What is in here
 
-## Features
+- `src/app/` - one folder per section: `hero`, `about`, `portofolio`, `contact`, `navbar`, `header`, `footer`, and a `notfound` page.
+- `src/app/app.routes.ts` - the routes between those sections.
+- `server.ts` - the SSR entry point.
+- `tailwind.config.js`, `postcss.config.js` - the styling setup.
 
-- **Angular Modern Architecture**: Component-driven design utilizing Angular's latest control flow and standalone components.
-- **Tailwind CSS Styling**: Responsive layout tokens, custom utility classes, and dark-mode compatible palettes.
-- **Server-Side Rendering (SSR)**: Pre-rendered HTML generated via `server.ts`.
-- **Full TypeScript Type Safety**: Typed models for project metadata, experience timelines and the tech stack.
+## What it does
 
-## Technology Stack
+Serves a single-page portfolio: the sections are routed rather than scrolled, and the page is rendered on the server as well as in the browser.
 
-- **Framework**: Angular 17+
-- **Styling**: Tailwind CSS, PostCSS
-- **Language**: TypeScript 5+
-- **SSR**: Angular Universal / Express server
+## What it is not
 
-## Local Setup
+- The contact form has no backend behind it: nothing sends or stores a message.
+- The project cards are written into the components, not loaded from a CMS or an API.
 
-```bash
-# Install dependencies
-npm install
+## Running it
 
-# Start local dev server
-npm start
-
-# Build production bundle with SSR
-npm run build
-```
+`npm install`, then `npm start` for the SSR server, or `npm run build` for the browser build.
